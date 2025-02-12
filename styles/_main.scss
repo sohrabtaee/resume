@@ -14,6 +14,14 @@
     color: $gray;
     margin: 0.5em 0;
   }
+  .full-list {
+    font-size: 1.2em;
+    color: $main-color;
+    margin-top: 1em;
+    margin-bottom: 0;
+    padding-top: 0.5em;
+    border-top: 2px dashed $main-color;
+  }
 }
 
 .experience {

@@ -1,5 +1,5 @@
 html {
-  font-size: 13px;
+  font-size: 12px;
   min-width: 100%;
 }
 
@@ -53,6 +53,11 @@ h6 {
 p {
   font-size: 1em;
   margin: 0 0 1em;
+}
+
+ul {
+  padding-left: 1em;
+  list-style-position: inside;
 }
 
 li {

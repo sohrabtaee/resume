@@ -1,4 +1,3 @@
 {
-  "includePaths": ["node_modules"],
-  "outputStyle": "compressed",
+  "includePaths": ["node_modules"]
 }

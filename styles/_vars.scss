@@ -1,5 +1,7 @@
+@use 'sass:color';
+
 $main-color: #411b44;
-$dark-color: darken(#411b44, 10%);
-$gray: darken(#d8dedc, 55%);
+$dark-color: color.adjust(#411b44, $lightness: -10%);
+$gray: color.adjust(#d8dedc, $lightness: -55%);
 $light-gray: #d8dedc;
-$dark-gray: darken(#d8dedc, 75%);
+$dark-gray: color.adjust(#d8dedc, $lightness: -75%);

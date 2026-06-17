@@ -1,5 +1,6 @@
 dist
 .cache
+.parcel-cache
 .vscode
 node_modules
 coverage

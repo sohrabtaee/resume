@@ -9,7 +9,8 @@
   font-display: block;
 }
 
-[class^="icon-"], [class*=" icon-"] {
+[class^='icon-'],
+[class*=' icon-'] {
   /* use !important to prevent issues with browser extensions that change fonts */
   font-family: 'icomoon' !important;
   speak: never;
@@ -25,33 +26,33 @@
 }
 
 .icon-language:before {
-  content: "\e907";
+  content: '\e907';
 }
 .icon-cogs:before {
-  content: "\e900";
+  content: '\e900';
 }
 .icon-gears:before {
-  content: "\e900";
+  content: '\e900';
 }
 .icon-stack-overflow:before {
-  content: "\e901";
+  content: '\e901';
 }
 .icon-github:before {
-  content: "\e902";
+  content: '\e902';
 }
 .icon-linkedin-square:before {
-  content: "\e903";
+  content: '\e903';
 }
 .icon-envelope:before {
-  content: "\e904";
+  content: '\e904';
   font-size: 0.85em;
 }
 .icon-graduation-cap:before {
-  content: "\e905";
+  content: '\e905';
 }
 .icon-mortar-board:before {
-  content: "\e905";
+  content: '\e905';
 }
 .icon-briefcase:before {
-  content: "\e906";
+  content: '\e906';
 }

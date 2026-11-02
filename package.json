@@ -4,7 +4,8 @@
   "description": "Sohrab Taee Resume (CV)",
   "scripts": {
     "dev": "parcel index.html",
-    "build": "parcel build index.html"
+    "build": "parcel build index.html",
+    "lint": "eslint ."
   },
   "repository": {
     "type": "git",
@@ -17,18 +18,23 @@
   },
   "homepage": "https://github.com/sohrabtaee/resume#readme",
   "devDependencies": {
+    "@eslint/js": "10.0.1",
     "@parcel/transformer-posthtml": "2.16.4",
     "@parcel/transformer-sass": "2.16.4",
-    "eslint": "10.5.0",
+    "eslint": "10.14.0",
     "eslint-config-prettier": "10.1.8",
-    "eslint-plugin-prettier": "5.5.6",
+    "eslint-plugin-prettier": "5.5.7",
+    "globals": "17.14.0",
     "parcel": "2.16.4",
     "posthtml": "0.16.7",
     "posthtml-include": "2.0.1",
-    "prettier": "3.8.4",
-    "sass": "1.101.0"
+    "prettier": "3.9.10",
+    "sass": "1.107.1"
   },
   "dependencies": {
     "normalize.css": "8.0.1"
+  },
+  "overrides": {
+    "minimatch": "^11.0.4"
   }
 }

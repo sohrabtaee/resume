@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "parcel index.html",
     "build": "parcel build index.html",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "pdf": "touch assets/sohrab-taee-resume.pdf && npm run build && node scripts/pdf.mjs",
+    "prepare": "husky"
   },
   "repository": {
     "type": "git",
@@ -25,10 +27,12 @@
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-prettier": "5.5.7",
     "globals": "17.14.0",
+    "husky": "9.1.7",
     "parcel": "2.16.4",
     "posthtml": "0.16.7",
     "posthtml-include": "2.0.1",
     "prettier": "3.9.10",
+    "puppeteer-core": "25.16.0",
     "sass": "1.107.1"
   },
   "dependencies": {

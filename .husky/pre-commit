@@ -1,0 +1,6 @@
+# Regenerate the PDF when it is missing or the commit touches anything that ends up in it
+if [ ! -f assets/sohrab-taee-resume.pdf ] ||
+  git diff --cached --name-only | grep -qE '^(index\.html|content/|styles/|assets/sohrab-taee\.jpg)'; then
+  npm run pdf
+  git add assets/sohrab-taee-resume.pdf
+fi

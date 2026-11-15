@@ -96,8 +96,11 @@ img {
   height: auto;
 }
 
-.print-only {
-  display: none;
+// Hidden everywhere except print, where each element keeps its own display
+@media not print {
+  .print-only {
+    display: none !important;
+  }
 }
 
 .section-title {
